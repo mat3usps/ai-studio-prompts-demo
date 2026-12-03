@@ -1,0 +1,112 @@
+{
+  "BATCH_LIMIT_EXCEEDED": {
+    "title": "Limite de arquivos excedido",
+    "message": "É possível carregar até 20 arquivos por vez. Selecione um grupo menor e tente novamente.",
+    "action_label": "Selecione novamente"
+  },
+  "UNSUPPORTED_FILE_FORMAT": {
+    "title": "Formato de arquivo não reconhecido",
+    "message": "Use imagens JPG, PNG ou WebP para continuar. Converta ou escolha outro arquivo compatível.",
+    "action_label": "Escolha outro arquivo"
+  },
+  "FILE_SIZE_EXCEEDED": {
+    "title": "Arquivo acima do tamanho permitido",
+    "message": "O tamanho máximo por arquivo é de 10 MB. Reduza a imagem ou escolha uma versão mais leve.",
+    "action_label": "Escolha outro arquivo"
+  },
+  "IMAGE_DIMENSIONS_EXCEEDED": {
+    "title": "Dimensões da imagem muito grandes",
+    "message": "Não foi possível carregar uma imagem dessa resolução. Redimensione o arquivo e tente novamente.",
+    "action_label": "Tente novamente"
+  },
+  "CORRUPTED_FILE": {
+    "title": "Não foi possível ler o arquivo",
+    "message": "O arquivo parece danificado ou incompleto. Verifique a imagem original e refaça o carregamento.",
+    "action_label": "Substitua o arquivo"
+  },
+  "DUPLICATE_FILE_DETECTED": {
+    "title": "Arquivo já existente no roteiro",
+    "message": "Este arquivo já faz parte do histórico. Descarte o item repetido ou confirme para manter ambos.",
+    "action_label": "Mantenha o arquivo"
+  },
+  "LOADING_CANCELED": {
+    "title": "Carregamento interrompido",
+    "message": "O carregamento foi cancelado antes de concluir. Inicie novamente para adicionar o registro.",
+    "action_label": "Carregue novamente"
+  },
+  "NETWORK_CONNECTION_ERROR": {
+    "title": "Falha na conexão durante o envio",
+    "message": "A internet oscilou durante o carregamento. Verifique a conexão e tente enviar o arquivo outra vez.",
+    "action_label": "Tente novamente"
+  },
+  "RATE_LIMIT_EXCEEDED": {
+    "title": "Muitos carregamentos em sequência",
+    "message": "O limite temporário de envios foi atingido. Aguarde alguns instantes antes de tentar novamente.",
+    "action_label": "Tente novamente"
+  },
+  "SECURITY_CHECK_FAILED": {
+    "title": "Arquivo incompatível com imagem",
+    "message": "O conteúdo do arquivo não pôde ser processado com segurança. Selecione uma imagem JPG ou PNG.",
+    "action_label": "Escolha outro arquivo"
+  },
+  "SERVER_UNAVAILABLE": {
+    "title": "Serviço temporariamente indisponível",
+    "message": "Não foi possível concluir o carregamento agora. Aguarde alguns instantes e tente novamente.",
+    "action_label": "Tente novamente"
+  },
+  "SESSION_ACCESS_DENIED": {
+    "title": "Sessão expirada ou sem permissão",
+    "message": "Não foi possível validar o acesso a este roteiro. Entre novamente na conta para continuar.",
+    "action_label": "Entre novamente"
+  },
+  "PROCESSING_TIMEOUT": {
+    "title": "Processamento demorou além do esperado",
+    "message": "O arquivo não foi finalizado a tempo. Tente reprocessar o item ou informe os dados manualmente.",
+    "action_label": "Reprocesse o arquivo"
+  },
+  "EXTRACTION_DATE_NOT_FOUND": {
+    "title": "Data e hora não identificadas",
+    "message": "Não foi possível encontrar a data na imagem. Informe dia e hora manualmente para salvar o ponto.",
+    "action_label": "Preencha manualmente"
+  },
+  "LOW_CONFIDENCE_DATE_TIME": {
+    "title": "Data ou fuso horário incertos",
+    "message": "A data extraída pode estar imprecisa para este roteiro. Revise o horário para confirmar o ponto.",
+    "action_label": "Revise o horário"
+  },
+  "LOCATION_NOT_FOUND": {
+    "title": "Localização não identificada na foto",
+    "message": "O ponto foi criado sem endereço ou cidade. Adicione o local manualmente para completar o roteiro.",
+    "action_label": "Adicione o local"
+  },
+  "PARTIAL_BATCH_SUCCESS": {
+    "title": "Carregamento parcialmente concluído",
+    "message": "Parte dos arquivos virou registro histórico, mas alguns falharam. Revise os itens pendentes.",
+    "action_label": "Revise as pendências"
+  },
+  "PROCESSING_STARTED": {
+    "title": "Arquivo recebido com sucesso",
+    "message": "Os dados da imagem estão sendo extraídos. O novo ponto aparecerá na linha do tempo em breve.",
+    "action_label": "Acompanhe a fila"
+  },
+  "HISTORICAL_RECORD_CREATED": {
+    "title": "Registro adicionado ao histórico",
+    "message": "Data e hora foram extraídas automaticamente e o novo ponto já está disponível no roteiro.",
+    "action_label": "Veja os detalhes"
+  },
+  "HISTORICAL_RECORD_CREATED_OFF_VIEWPORT": {
+    "title": "Ponto salvo em outro período",
+    "message": "O registro foi inserido fora da data exibida na tela. Acesse o período para conferir o ponto.",
+    "action_label": "Acesse o registro"
+  },
+  "BATCH_LOADING_COMPLETED": {
+    "title": "Todos os arquivos foram processados",
+    "message": "O carregamento em lote foi concluído e os novos pontos já constam na visualização histórica.",
+    "action_label": "Explore o roteiro"
+  },
+  "MANUAL_RECORD_SAVED": {
+    "title": "Registro histórico atualizado",
+    "message": "Os dados informados foram salvos e o ponto já está posicionado na ordem correta do roteiro.",
+    "action_label": "Visualize o ponto"
+  }
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "ticketi_id": "TKT-101",
+    "original_ref": "SECURITY_CHECK_FAILED",
+    "category": "BUG _CRÍTICO",
+    "severity": "ALTA",
+    "user_pain": "Risco de falha de segurança ou bloqueio indevido por arquivo incompatível com imagem válida.",
+    "proposed_action": "Implementar validação estrita de Magic Bytes no Back-end, bloqueio de SVG e entrega isolada via CDN."
+  },
+  {
+    "ticketi_id": "TKT-102",
+    "original_ref": "CORRUPTED_FILE",
+    "category": "BUG _CRÍTICO",
+    "severity": "ALTA",
+    "user_pain": "Usuário perde o envio ao tentar carregar imagem danificada ou incompleta sem recuperação clara.",
+    "proposed_action": "Validar integridade do cabeçalho do arquivo no client antes do envio e exibir card individual com ação de substituição."
+  },
+  {
+    "ticketi_id": "TKT-103",
+    "original_ref": "SESSION_ACCESS_DENIED",
+    "category": "BUG _CRÍTICO",
+    "severity": "ALTA",
+    "user_pain": "Perda de progresso do carregamento quando a sessão expira ou falha a autorização de acesso ao roteiro.",
+    "proposed_action": "Implementar refresh silencioso de token, checagem anti-IDOR nos jobs e preservação do estado local após login."
+  },
+  {
+    "ticketi_id": "TKT-104",
+    "original_ref": "SERVER_UNAVAILABLE",
+    "category": "BUG _CRÍTICO",
+    "severity": "ALTA",
+    "user_pain": "Indisponibilidade da API impede a criação de novos registros históricos no roteiro.",
+    "proposed_action": "Adotar enfileiramento assíncrono com HTTP 202 no Back-end e retry com backoff exponencial no Front-end."
+  },
+  {
+    "ticketi_id": "TKT-105",
+    "original_ref": "PROCESSING_TIMEOUT",
+    "category": "BUG _CRÍTICO",
+    "severity": "ALTA",
+    "user_pain": "Processamento de imagem trava indefinidamente na fila sem concluir o ponto histórico.",
+    "proposed_action": "Configurar Dead Letter Queue (DLQ) no worker, timeout máximo de polling na UI e transição para fallback manual."
+  },
+  {
+    "ticketi_id": "TKT-106",
+    "original_ref": "IMAGE_DIMENSIONS_EXCEEDED",
+    "category": "BUG _CRÍTICO",
+    "severity": "ALTA",
+    "user_pain": "Imagens de altíssima resolução travam a memória do navegador ou derrubam o processamento no servidor.",
+    "proposed_action": "Validar naturalWidth e naturalHeight no client contra Pixel Flood e redimensionar via Web Worker antes do envio."
+  },
+  {
+    "ticketi_id": "TKT-107",
+    "original_ref": "NETWORK_CONNECTION_ERROR",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "ALTA",
+    "user_pain": "Oscilações de internet em viagem interrompem o carregamento sem manter os arquivos na fila.",
+    "proposed_action": "Implementar fila local resiliente com botão de retry individual e guarda beforeunload durante envios ativos."
+  },
+  {
+    "ticketi_id": "TKT-108",
+    "original_ref": "EXTRACTION_DATE_NOT_FOUND",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "ALTA",
+    "user_pain": "Imagens sem metadados EXIF ou com OCR ilegível ficam bloqueadas sem virar ponto no histórico.",
+    "proposed_action": "Desenvolver fluxo de fallback manual com date-time picker no próprio card com erro de extração."
+  },
+  {
+    "ticketi_id": "TKT-109",
+    "original_ref": "LOW_CONFIDENCE_DATE_TIME",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Datas ambíguas ou sem fuso horário geram registros fora da ordem cronológica real do roteiro.",
+    "proposed_action": "Exibir badge de baixa confiança no ponto inserido com popover rápido para ajuste de data e fuso horário."
+  },
+  {
+    "ticketi_id": "TKT-110",
+    "original_ref": "LOCATION_NOT_FOUND",
+    "category": "NEW_FEATURE",
+    "severity": "MEDIA",
+    "user_pain": "Ponto histórico é criado apenas com dia e hora, ficando sem localização no mapa do roteiro.",
+    "proposed_action": "Extrair coordenadas gerais via EXIF com strip de privacidade posterior e integrar autocomplete de locais."
+  },
+  {
+    "ticketi_id": "TKT-111",
+    "original_ref": "PARTIAL_BATCH_SUCCESS",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Falha em um arquivo do lote gera dúvida sobre quais imagens foram salvas na linha do tempo.",
+    "proposed_action": "Criar banner de resumo de lote separando itens concluídos de falhos com ação direta de retry nos pendentes."
+  },
+  {
+    "ticketi_id": "TKT-112",
+    "original_ref": "UNSUPPORTED_FILE_FORMAT",
+    "category": "NEW_FEATURE",
+    "severity": "MEDIA",
+    "user_pain": "Usuários móveis enfrentam bloqueio ao tentar enviar fotos no formato HEIC nativo do iOS.",
+    "proposed_action": "Implementar conversão automática de HEIC para JPEG e feedback visual imediato na Dropzone para formatos não aceitos."
+  },
+  {
+    "ticketi_id": "TKT-113",
+    "original_ref": "FILE_SIZE_EXCEEDED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Fotos originais ultrapassam 10 MB e exigem redução manual externa antes do envio.",
+    "proposed_action": "Adicionar compressão automática em Web Worker no Front-end preservando legibilidade para OCR."
+  },
+  {
+    "ticketi_id": "TKT-114",
+    "original_ref": "BATCH_LIMIT_EXCEEDED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Seleção de álbuns grandes de viagem é barrada de uma vez pelo limite de 20 arquivos por lote.",
+    "proposed_action": "Implementar fila paginada automática no Front-end para processar lotes maiores respeitando o limite de concorrência."
+  },
+  {
+    "ticketi_id": "TKT-115",
+    "original_ref": "DUPLICATE_FILE_DETECTED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Envio acidental de imagens repetidas polui a linha do tempo com registros duplicados.",
+    "proposed_action": "Calcular hash SHA-256 no client via crypto.subtle e exibir opção explícita de descartar ou manter arquivo."
+  },
+  {
+    "ticketi_id": "TKT-116",
+    "original_ref": "RATE_LIMIT_EXCEEDED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Múltiplos envios em sequência disparam bloqueio temporário sem indicar quando tentar novamente.",
+    "proposed_action": "Ler o header Retry-After da API e renderizar contador regressivo dinâmico no botão de reenvio."
+  },
+  {
+    "ticketi_id": "TKT-117",
+    "original_ref": "LOADING_CANCELED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Cancelamento acidental ou troca de aba interrompe o envio e obriga nova seleção manual.",
+    "proposed_action": "Usar AbortController por item e restaurar jobs ativos em segundo plano via endpoint GET pending-uploads."
+  },
+  {
+    "ticketi_id": "TKT-118",
+    "original_ref": "HISTORICAL_RECORD_CREATED_OFF_VIEWPORT",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "BAIXA",
+    "user_pain": "Ponto de período antigo é salvo fora da área visível e usuário acredita que o registro falhou.",
+    "proposed_action": "Exibir toast de confirmação com botão âncora que rola a timeline até a data exata do novo registro."
+  },
+  {
+    "ticketi_id": "TKT-119",
+    "original_ref": "PROCESSING_STARTED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "BAIXA",
+    "user_pain": "Tempo de extração assíncrona gera incerteza sobre o andamento após o envio do arquivo.",
+    "proposed_action": "Renderizar skeleton card com indicador de status em tempo real via WebSocket ou SSE logo após HTTP 202."
+  },
+  {
+    "ticketi_id": "TKT-120",
+    "original_ref": "MANUAL_RECORD_SAVED",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "BAIXA",
+    "user_pain": "Após edição manual, usuário precisa confirmar visualmente o posicionamento do ponto na cronologia.",
+    "proposed_action": "Aplicar ordenação determinística na timeline e destaque visual temporário no card recém-atualizado."
+  },
+  {
+    "ticketi_id": "TKT-121",
+    "original_ref": "BATCH_LOADING_COMPLETED",
+    "category": "NEW_FEATURE",
+    "severity": "BAIXA",
+    "user_pain": "Conclusão de grandes lotes em segundo plano carece de resumo consolidado para navegar pelos novos pontos.",
+    "proposed_action": "Exibir notificação consolidada do lote com total de pontos adicionados e atalho para visualização no roteiro."
+  },
+  {
+    "ticketi_id": "TKT-122",
+    "original_ref": "HISTORICAL_RECORD_CREATED",
+    "category": "NEW_FEATURE",
+    "severity": "BAIXA",
+    "user_pain": "Registro é criado automaticamente, mas carece de ações sociais rápidas para enriquecer ou compartilhar o marco.",
+    "proposed_action": "Adicionar menu de ações rápidas no card recém-criado para incluir legenda, marcar local ou compartilhar na rede."
+  }
+]
